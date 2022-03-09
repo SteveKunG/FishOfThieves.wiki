@@ -10,9 +10,6 @@ Here you will find the information what fish can do. Where it spawns. And some a
 * [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fish-of-thieves)
 * [Modrinth](https://modrinth.com/mod/fish-of-thieves)
 
-## Pages
-* [Mod Information](info.md)
-
 ## Configurations
 Currently, We only have Trophy Max Health and rare variants probability configs.
 
