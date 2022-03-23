@@ -144,4 +144,13 @@ I won't spoil you much, have fun!
 
 # Compatibility
 
-- [Canvas Renderer](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) - Glowing layer for fishes
+## Fabric
+- [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric)
+- [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia-fabric)
+- [Canvas Renderer](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) - Glowing layer for fish
+
+## Forge
+- [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
+- [Fishing Real](https://www.curseforge.com/minecraft/mc-mods/fishing-real)
+- [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia-fabric)
+- [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
