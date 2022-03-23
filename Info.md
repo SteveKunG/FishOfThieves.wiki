@@ -154,3 +154,5 @@ I won't spoil you much, have fun!
 - [Fishing Real](https://www.curseforge.com/minecraft/mc-mods/fishing-real)
 - [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia-fabric)
 - [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+
+![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/aquaculture_compat.png)
