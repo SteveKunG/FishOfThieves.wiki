@@ -7,7 +7,7 @@ This is all items existed in the Fish of Thieves. All the fish has food and satu
 # Spawning
 Fishes in the mod has different spawning conditions. Depends on biomes or day-night cycle, etc.
 
-And it has a 10% chance to spawn in trophy size (can be configured), just like in the Sea of Thieves.
+And it has a 15% chance to spawn in trophy size (can be configured), just like in the Sea of Thieves.
 
 ## Splashtails
 Can be found in the ocean biomes.
