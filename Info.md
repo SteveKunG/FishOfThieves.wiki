@@ -140,7 +140,7 @@ Can be found in the ocean biomes and during thunderstorm.
 There are 7 advancements for people who love challenges to get all of them and 2 hidden advancements you might not know.
 I won't spoil you much, have fun!
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/advancements.png)
+![](https://i.imgur.com/QGeyqu5.png)
 
 # Compatibility
 
