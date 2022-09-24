@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/logo.png" alt="logo" width="400"/>
+![](https://i.imgur.com/jOGOs3T.png)
 
 ## Welcome to the Fish of Thieves wiki!
 
@@ -13,6 +13,6 @@ Here you will find the information what fish can do. Where it spawns. And some a
 ## Configurations
 Currently, We only have Trophy Max Health and rare variants probability configs.
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/config1.png)
+![](https://i.imgur.com/jZ5mx2f.png)
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/config2.png)
+![](https://i.imgur.com/ktC5WJj.png)
