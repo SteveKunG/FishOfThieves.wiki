@@ -15,4 +15,4 @@ Currently, We only have Trophy Max Health and rare variants probability configs.
 
 ![](https://i.imgur.com/jZ5mx2f.png)
 
-![](https://i.imgur.com/ktC5WJj.png)
+![](https://i.imgur.com/QiMPDcm.png)
