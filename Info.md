@@ -18,7 +18,7 @@ Can be found in the ocean biomes.
 * Umber:  _10% Chance_
 * Seafoam:  _Night Time & See Sky_
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/splashtails.png)
+![](https://i.imgur.com/HmSRuY5.png)
 
 ## Pondies
 Can be found in the river and forest biomes.
