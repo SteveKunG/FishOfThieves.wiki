@@ -29,7 +29,7 @@ Can be found in the river and forest biomes.
 * Bright:  _10% Chance & Day Time_
 * Moonsky:  _Night Time & See Sky_
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/pondies.png)
+![](https://i.imgur.com/NXQ7TS7.png)
 
 ## Islehoppers
 Some variant can be found around island coast using new 1.18 terrain system. Specific biomes or around the blocks.
@@ -43,7 +43,7 @@ Some variant can be found around island coast using new 1.18 terrain system. Spe
 #### Behaviors
 * Inflicting damage and poison to a mob when take damage
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/islehoppers.png)
+![](https://i.imgur.com/wPIZ3Fd.png)
 
 ## Ancientscales
 Can be found in the lukewarm ocean biomes or the ocean ruins.
@@ -54,7 +54,7 @@ Can be found in the lukewarm ocean biomes or the ocean ruins.
 * Bone:  _10% Chance & Inside Mineshaft and Stronghold if it flooded_
 * Starshine:  _Night Time & See Sky & Moon Phase third quarter to first quarter_
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/ancientscales.png)
+![](https://i.imgur.com/0FjICMu.png)
 
 ## Plentifins
 Can be found in the warm/lukewarm ocean biomes. Bonedust often found in Mineshaft/Stronghold.
@@ -65,9 +65,9 @@ Can be found in the warm/lukewarm ocean biomes. Bonedust often found in Mineshaf
 * Bonedust:  _10% Chance or Inside Mineshaft and Stronghold if it flooded_
 * Watery:  _Night Time & See Sky_
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/plentifins.png)
+![](https://i.imgur.com/n5TwClQ.png)
 
-## Wildsplashes
+## Wildsplash
 Can be found in the warm ocean and lush caves biomes. Some are in specific biomes or around the blocks.
 
 * Russet:  _Always_
@@ -76,7 +76,7 @@ Can be found in the warm ocean and lush caves biomes. Some are in specific biome
 * Muddy:  _10% Chance & In Swamp Biomes_
 * Coral:  _Night Time & See Sky & In Warm Ocean & Around Coral Reef minimum 24 blocks_
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/wildsplashes.png)
+![](https://i.imgur.com/QnaVdjV.png)
 
 ## Devilfish
 Can be found in the deep caves.
@@ -90,7 +90,7 @@ Can be found in the deep caves.
 #### Behaviors
 * Attack undead mobs
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/devilfish.png)
+![](https://i.imgur.com/Vnbyuae.png)
 
 ## Battlegills
 Can be found in the Pillager Outpost/Ocean Monument and during raids
@@ -104,7 +104,7 @@ Can be found in the Pillager Outpost/Ocean Monument and during raids
 #### Behaviors
 * Attack undead mobs/Ocean hostile mobs
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/battlegills.png)
+![](https://i.imgur.com/AsSluAi.png)
 
 ## Wreckers
 Can be found only in the Shipwrecks.
@@ -119,7 +119,7 @@ Can be found only in the Shipwrecks.
 * Attack mobs/players
 * Swim around a nearby Shipwreck
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/wreckers.png)
+![](https://i.imgur.com/z7AG6hd.png)
 
 ## Stormfish
 Can be found in the ocean biomes and during thunderstorm.
@@ -134,7 +134,7 @@ Can be found in the ocean biomes and during thunderstorm.
 * Chance of lightning strikes if it is swimming near the ocean surface
 * Immune to Lightning Bolt
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/stormfish.png)
+![](https://i.imgur.com/2JFzeNH.png)
 
 # Advancements
 There are 7 advancements for people who love challenges to get all of them and 2 hidden advancements you might not know.
