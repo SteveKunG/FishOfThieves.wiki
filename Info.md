@@ -1,9 +1,9 @@
-# Overall
+# Overview
 ![](https://i.imgur.com/MLzPhs6.png)
 
-# Items
-
 ![2022-11-14_16 01 14](https://user-images.githubusercontent.com/6128413/201619489-cc52c6c2-575e-4002-af03-a4982eec16de.png)
+
+---
 
 # Foods
 | Name | Food points | Saturation modifier | Effect |
@@ -29,6 +29,8 @@
 | ![cooked_wrecker](https://user-images.githubusercontent.com/6128413/201623510-6e7cf6cb-f8d0-4e6d-9086-5d687132aa2c.png) Cooked Wrecker | 6 | 0.65 | None
 | ![stormfish](https://user-images.githubusercontent.com/6128413/201623582-73f70c13-ffc9-4963-b565-5e2b8b17fc4d.png) Raw Stormfish | 2 | 0.25 | None
 | ![cooked_stormfish](https://user-images.githubusercontent.com/6128413/201623607-759d6c0a-b98c-4aad-9d99-89cb38146f31.png) Cooked Stormfish | 6 | 0.65 | None
+
+---
 
 # Spawning
 Fishes in the mod has different spawning conditions. Depends on biomes or day-night cycle, etc.
@@ -162,11 +164,15 @@ Can be found in the ocean biomes and during thunderstorm.
 
 ![](https://i.imgur.com/2JFzeNH.png)
 
+---
+
 # Advancements
 There are 7 advancements for people who love challenges to get all of them and 2 hidden advancements you might not know.
 I won't spoil you much, have fun!
 
 ![](https://i.imgur.com/QGeyqu5.png)
+
+---
 
 # Compatibility
 
