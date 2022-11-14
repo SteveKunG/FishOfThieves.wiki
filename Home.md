@@ -6,12 +6,24 @@ This mod is focused only adds all the fish from Sea of Thieves. It's adapted to 
 
 Here you will find the information what fish can do. Where it spawns. And some advancements included!
 
+---
+
 ## Download
 * [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fish-of-thieves)
 * [Modrinth](https://modrinth.com/mod/fish-of-thieves)
 
+---
+
 ## Configurations
-Currently, We only have Trophy Max Health and rare variants probability configs.
+
+### General
+- Trophy Max Health
+- Simple Spawning Condition
+  - Each fish and each variant has special spawning conditions requirement. If enabled, special conditions won't be applied and set to always spawn. Including rare variants and night variants as well. Note: Night Time or Probability still working regardless of this option.
+
+### Spawn Rate
+- Trophy Probability
+- Fish Variant Probability
 
 ![](https://i.imgur.com/jZ5mx2f.png)
 
