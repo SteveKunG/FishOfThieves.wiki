@@ -3,9 +3,19 @@
 
 # Items
 
-This is all items existed in the Fish of Thieves. All the fish has food and saturation same as Salmon.
+![2022-11-14_16 01 14](https://user-images.githubusercontent.com/6128413/201619489-cc52c6c2-575e-4002-af03-a4982eec16de.png)
 
-![](https://raw.githubusercontent.com/SteveKunG/FishOfThieves/1.18.x_architectury/docs/images/items.png)
+# Foods
+| Name | Food points | Saturation modifier |
+| ----------- | ----------- | ----------- |
+| Raw Splashtail | 2 | 0.1 |
+| Cooked Splashtail | 6 | 0.6 |
+| Raw Pondie | 1 | 0.1 |
+| Cooked Pondie | 5 | 0.5 |
+| Raw Splashtail | 2 | 0.1 |
+| Cooked Splashtail | 6 | 0.6 |
+| Raw Splashtail | 2 | 0.1 |
+| Cooked Splashtail | 6 | 0.6 |
 
 # Spawning
 Fishes in the mod has different spawning conditions. Depends on biomes or day-night cycle, etc.
