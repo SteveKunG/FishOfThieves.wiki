@@ -41,7 +41,7 @@ Can be found in the ocean biomes.
 * Ruby:  _Always_
 * Sunny:  _Day Time_
 * Indigo:  _Always_
-* Umber:  _10% Chances_
+* Umber:  _10% chance_
 * Seafoam:  _Night Time & See Sky_
 
 ![](https://i.imgur.com/HmSRuY5.png)
@@ -52,7 +52,7 @@ Can be found in the river and forest biomes.
 * Charcoal:  _Always_
 * Orchid:  _Always_
 * Bronze:  _Always_
-* Bright:  _10% Chances & Day Time_
+* Bright:  _10% chance & Day Time_
 * Moonsky:  _Night Time & See Sky_
 
 ![](https://i.imgur.com/NXQ7TS7.png)
@@ -63,7 +63,7 @@ Some variant can be found around island coast using new 1.18 terrain system. Spe
 * Stone:  _Beach Coast_
 * Moss:  _Jungle Biomes, Swamp and Lush Caves_
 * Honey:  _Bee Nest/Beehive with honey filled within 5 blocks_
-* Raven:  _10% Chances & In the deep cave_
+* Raven:  _10% chance & In the deep cave_
 * Amethyst:  _Around Amethyst Geode, Minimum 16 blocks_
 
 #### Behaviors
@@ -77,7 +77,7 @@ Can be found in the lukewarm ocean biomes or the ocean ruins.
 * Almond:  _Always_
 * Sapphire:  _Always_
 * Smoke:  _Always_
-* Bone:  _10% Chances & Inside Mineshaft and Stronghold if it flooded_
+* Bone:  _10% chance & Inside Mineshaft and Stronghold if it flooded_
 * Starshine:  _Night Time & See Sky & Moon Phase third quarter to first quarter_
 
 ![](https://i.imgur.com/0FjICMu.png)
@@ -88,7 +88,7 @@ Can be found in the warm/lukewarm ocean biomes. Bonedust often found in Mineshaf
 * Olive:  _Always_
 * Amber:  _Dawn or Dusk & Not raining_
 * Cloudy:  _Raining & See Sky_
-* Bonedust:  _10% Chances or Inside Mineshaft and Stronghold if it flooded_
+* Bonedust:  _10% chance or Inside Mineshaft and Stronghold if it flooded_
 * Watery:  _Night Time & See Sky_
 
 ![](https://i.imgur.com/n5TwClQ.png)
@@ -99,7 +99,7 @@ Can be found in the warm ocean and lush caves biomes. Some are in specific biome
 * Russet:  _Always_
 * Sandy:  _Beach Coast_
 * Ocean:  _Ocean Biomes_
-* Muddy:  _10% Chances & In Swamp Biomes_
+* Muddy:  _10% chance & In Swamp Biomes_
 * Coral:  _Night Time & See Sky & In Warm Ocean & Around Coral Reef minimum 24 blocks_
 
 ![](https://i.imgur.com/QnaVdjV.png)
@@ -110,7 +110,7 @@ Can be found in the deep caves.
 * Ashen:  _Always_
 * Seashell:  _Always_
 * Lava:  _Around Lava within 4 blocks_
-* Forsaken:  _10% Chances_
+* Forsaken:  _10% chance_
 * Firelight:  _Night Time & Around Lava/Magma Block within 4 blocks_
 
 #### Behaviors
@@ -124,7 +124,7 @@ Can be found in the Pillager Outpost/Ocean Monument and during raids
 * Jade:  _Always_
 * Sky:  _See Sky_
 * Rum:  _Always_
-* Sand:  _10% Chances & In Warm/Lukewarm Ocean biomes_
+* Sand:  _10% chance & In Warm/Lukewarm Ocean biomes_
 * Bittersweet:  _Night Time & See Sky_
 
 #### Behaviors
@@ -138,7 +138,7 @@ Can be found only in the Shipwrecks.
 * Rose:  _Always_
 * Sun:  _Day Time & See Sky_
 * Blackcloud:  _Thundering & See Sky_
-* Snow:  _10% Chances & In Frozen Ocean biomes_
+* Snow:  _10% chance & In Frozen Ocean biomes_
 * Moon:  _Night Time & See Sky & Not New Moon_
 
 #### Behaviors
@@ -153,7 +153,7 @@ Can be found in the ocean biomes and during thunderstorm.
 * Ancient:  _Always_
 * Shores:  _Coast_
 * Wild:  _Sparse Jungle_
-* Shadow:  _10% Chances & Skylight lower than or equals 4_
+* Shadow:  _10% chance & Skylight lower than or equals 4_
 * Twilight:  _Night Time_
 
 #### Behaviors
