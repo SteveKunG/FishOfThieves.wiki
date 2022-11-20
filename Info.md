@@ -37,7 +37,7 @@
 # Spawning
 Fishes in the mod has different spawning conditions. Depends on biomes or day-night cycle, etc.
 
-If you want a simple spawning just like in Sea of Thieves. You can enable Simple Spawning Condition in the config.
+If you want a simple spawning just like in Sea of Thieves. You can enable `Simple Spawning Condition` in the config.
 
 And it has a 15% chance to spawn in trophy size (can be configured).
 
@@ -64,7 +64,7 @@ Can be found in the River and Forest biomes.
 ![](https://i.imgur.com/NXQ7TS7.png)
 
 ## Islehoppers
-Some variant can be found around island coast using new 1.18 terrain system. Specific biomes or around the blocks.
+Some variant can be found at around the island coast using new 1.18 terrain system. Specific biomes or around the blocks.
 
 * Stone: _Always & Beach Coast_
 * Moss: _Jungle, Swamp and Lush Caves biomes_
@@ -78,7 +78,7 @@ Some variant can be found around island coast using new 1.18 terrain system. Spe
 ![](https://i.imgur.com/wPIZ3Fd.png)
 
 ## Ancientscales
-Can be found in the lukewarm ocean biomes or the ocean ruins.
+Can be found in the Lukewarm Ocean biomes or the Ocean Ruins.
 
 * Almond: _Always_
 * Sapphire: _Always_
