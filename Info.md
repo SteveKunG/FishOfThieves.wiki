@@ -16,17 +16,17 @@ All fish can drop a Fish Bone, drop chance is 2.5%.
 # Items
 ## Worms
 * Earthworms
-Can be found when digging any dirt blocks and no water surrounded, drop chance is 1-5%.
+   - Can be found when digging any dirt blocks and no water surrounded, drop chance is 1-5%.
 
 ![2022-11-27_22 03 24](https://user-images.githubusercontent.com/6128413/204142263-fa2645f4-07df-4d29-bad2-73f04fabf08c.png)
 
 * Grubs
-Can be found when digging any sand blocks and no water surrounded, drop chance is 1-5%.
+   - Can be found when digging any sand blocks and no water surrounded, drop chance is 1-5%.
 
 ![2022-11-27_22 07 39](https://user-images.githubusercontent.com/6128413/204142375-541e0173-a49f-4a5f-8ff5-11180a5d2a2e.png)
 
 * Leeches
-Can be found when digging any sand blocks with water surrounded and must be in the Beach biome at coastline or River biomes, drop chance is 1-5%.
+   - Can be found when digging any sand blocks with water surrounded and must be in the Beach biome at coastline or River biomes, drop chance is 1-5%.
 
 ![2022-11-27_22 10 34](https://user-images.githubusercontent.com/6128413/204142537-a92e36ff-fb78-49e4-87c1-152f59289f17.png)
 
