@@ -132,11 +132,3 @@ Can be found in the Ocean biomes and during thunderstorm.
 ![](https://i.imgur.com/2JFzeNH.png)
 
 ---
-
-# Advancements
-There are 7 advancements for people who love challenges to get all of them and 2 hidden advancements you might not know.
-I won't spoil you much, have fun!
-
-![](https://i.imgur.com/QGeyqu5.png)
-
----
