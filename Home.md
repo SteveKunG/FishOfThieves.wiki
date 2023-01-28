@@ -35,3 +35,11 @@ Here you will find the information what fish can do. Where it spawns. And some a
 ![](https://i.imgur.com/jZ5mx2f.png)
 
 ![](https://i.imgur.com/QiMPDcm.png)
+
+---
+
+## Advancements
+There are 7 advancements for people who love challenges to get all of them and 2 hidden advancements you might not know.
+I won't spoil you much, have fun!
+
+![](https://i.imgur.com/QGeyqu5.png)
