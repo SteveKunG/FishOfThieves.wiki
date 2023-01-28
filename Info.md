@@ -1,12 +1,3 @@
-# Overview
-![](https://i.imgur.com/MLzPhs6.png)
-
-![](https://i.imgur.com/PeaQpJI.png)
-
-![2022-11-14_16 01 14](https://user-images.githubusercontent.com/6128413/201619489-cc52c6c2-575e-4002-af03-a4982eec16de.png)
-
----
-
 # Block
 ## Fish Bone
 All fish can drop a Fish Bone, drop chance is 2.5%.
