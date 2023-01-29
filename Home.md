@@ -11,9 +11,11 @@ Here you will find the information what fish can do. Where it spawns. And some a
 ## Overview
 ![](https://i.imgur.com/MLzPhs6.png)
 
-![](https://i.imgur.com/PeaQpJI.png)
+![](https://user-images.githubusercontent.com/6128413/215324555-e2461919-2953-40e1-8bc0-4c341f8e1e91.png)
 
-![2022-11-14_16 01 14](https://user-images.githubusercontent.com/6128413/201619489-cc52c6c2-575e-4002-af03-a4982eec16de.png)
+![](https://user-images.githubusercontent.com/6128413/215324986-018a6aaa-b5a3-4827-8325-d236c044646f.png)
+
+---
 
 ## Download
 * [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fish-of-thieves)
