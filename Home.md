@@ -40,7 +40,7 @@ Here you will find the information what fish can do. Where it spawns. And some a
 ### General
 - Trophy Max Health
 - Simple Spawning Condition
-  - Each fish and each variant has special spawning conditions requirement. If enabled, special conditions won't be applied and set to always spawn. Including rare variants and night variants as well. Note: Night Time or Probability still working regardless of this option.
+  - Allows for easy spawning of all fish variants, regardless of their special conditions. If enabled, spawning will always occur, including for rare and night variants. Note: night time and rare variant probability settings still apply.
 
 ### Spawn Rate
 - Trophy Probability
@@ -53,7 +53,6 @@ Here you will find the information what fish can do. Where it spawns. And some a
 ---
 
 ## Advancements
-There are 7 advancements for people who love challenges to get all of them and 2 hidden advancements you might not know.
-I won't spoil you much, have fun!
+There are 7 challenging advancements to obtain, plus 2 hidden ones that you may discover. Have fun and good luck!
 
 ![](https://i.imgur.com/QGeyqu5.png)
