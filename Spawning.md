@@ -1,8 +1,8 @@
-Fishes in the mod has different spawning conditions. Depends on biomes or day-night cycle, etc.
+Fish in the mod have varying spawning conditions based on biomes, day-night cycles, etc. 
 
-If you want a simple spawning just like in Sea of Thieves. You can enable `Simple Spawning Condition` in the config.
+To simplify spawning, like in Sea of Thieves, enable the `Simple Spawning Condition` in the config
 
-And it has a 15% chance to spawn in [trophy size](https://seaofthieves.fandom.com/wiki/Fish#Trophy_Fish) (can be configured).
+With a 15% chance to spawn in [trophy size](https://seaofthieves.fandom.com/wiki/Fish#Trophy_Fish) (configurable).
 
 ## Splashtails
 Can be found in the Ocean biomes.
