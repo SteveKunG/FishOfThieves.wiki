@@ -5,11 +5,17 @@
 This mod exclusively adds all fish from the Sea of Thieves game,
 adapted for Minecraft gameplay with unique behaviors and features.
 
-Here you can find the information what fish can do, spawning locations, advancements, etc.
+Here you can find all the information about blocks, items, fish, spawning conditions and locations, advancements, etc.
+
+### Download Links
+
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fish-of-thieves)
+* [Modrinth](https://modrinth.com/mod/fish-of-thieves)
 
 ---
 
 ## Overview
+
 ![](https://i.imgur.com/MLzPhs6.png)
 
 ***
@@ -27,33 +33,3 @@ Here you can find the information what fish can do, spawning locations, advancem
 ***
 
 ![](https://user-images.githubusercontent.com/6128413/215324986-018a6aaa-b5a3-4827-8325-d236c044646f.png)
-
----
-
-## Download
-* [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fish-of-thieves)
-* [Modrinth](https://modrinth.com/mod/fish-of-thieves)
-
----
-
-## Configurations
-
-### General
-- Trophy Max Health
-- Simple Spawning Condition
-  - Allows for easy spawning of all fish variants, regardless of their special conditions. If enabled, spawning will always occur, including for rare and night variants. Note: Nighttime and rare variant probability settings still apply.
-
-### Spawn Rate
-- Trophy Probability
-- Fish Variant Probability
-
-![](https://i.imgur.com/jZ5mx2f.png)
-
-![](https://i.imgur.com/QiMPDcm.png)
-
----
-
-## Advancements
-There are seven challenging advancements to obtain, plus two hidden ones that you may discover. Have fun and good luck!
-
-![](https://i.imgur.com/QGeyqu5.png)

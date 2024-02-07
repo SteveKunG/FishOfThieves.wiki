@@ -1,5 +1,9 @@
 ## [[Home|Home]]
 
+### General
+- [[Advancements|Advancements]]
+- [[Configurations|Configurations]]
+
 ### Blocks
 - [[Fish Bone|Fish-Bone]]
 - [[Fish Plaque|Fish-Plaque]]
