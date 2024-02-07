@@ -1,133 +1,150 @@
-Fish in the mod have varying spawning conditions based on biomes, day-night cycles, etc. 
+## Spawning Mechanics
 
-To simplify spawning, like in Sea of Thieves, enable the `Simple Spawning Condition` in the config
+All fish spawning conditions are based on biomes, day-night cycles, surrounding blocks, terrain conditions, etc.
 
-With a 15% chance to spawn in [trophy size](https://seaofthieves.fandom.com/wiki/Fish#Trophy_Fish) (configurable).
+With a 15% chance to spawn with [trophy size](https://seaofthieves.fandom.com/wiki/Fish#Trophy_Fish) (configurable).
 
-## Splashtails
-Can be found in the Ocean biomes.
+To simplify spawning, like in the Sea of Thieves. Enable the `Simple Spawning Condition` in the config.
 
-* Ruby: _Always_
-* Sunny: _Day Time & See Sky_
-* Indigo: _Always_
+### Splashtails
+
+It can be found in the ocean biomes.
+
+* Ruby: _Common_
+* Sunny: _During daytime and must see the sky_
+* Indigo: _Common_
 * Umber: _10% chance_
-* Seafoam: _Night Time & See Sky_
+* Seafoam: _During nighttime and must see the sky_
 
 ![](https://i.imgur.com/HmSRuY5.png)
 
-## Pondies
-Can be found in the River and Forest biomes.
+### Pondies
 
-* Charcoal: _Always_
-* Orchid: _Always_
-* Bronze: _Always_
-* Bright: _10% chance & Day Time & See Sky_
-* Moonsky: _Night Time & See Sky_
+It can be found in the river and forest biomes.
+
+* Charcoal: _Common_
+* Orchid: _Common_
+* Bronze: _Common_
+* Bright: _During daytime and must see the sky with 10% chance_
+* Moonsky: _During nighttime and must see the sky_
 
 ![](https://i.imgur.com/NXQ7TS7.png)
 
-## Islehoppers
-Some variant can be found at around the island coast using new 1.18 terrain system. Specific biomes or around the blocks.
+### Islehoppers
 
-* Stone: _Always & Beach Coast_
+It can be found at around the island coast with specific biomes or around the blocks.
+
+* Stone: _Beach Coast_
 * Moss: _Jungle, Swamp and Lush Caves biomes_
-* Honey: _Bee Nest/Beehive with honey filled within 8 blocks_
-* Raven: _10% chance & In the deep cave_
-* Amethyst: _Around Amethyst Geode, Minimum 16 blocks_
+* Honey: _Bee Nest or Beehive with honey filled within eight blocks_
+* Raven: _In the deep cave with 10% chance_
+* Amethyst: _Amethyst Blocks within 16 blocks (You might need to fill water inside amethyst geode)_
 
 #### Behaviors
-* Inflicting damage and poison to a mob when take damage
+
+* Inflicting damage and poison to a mob when taking damage (Default to `false`, can be configured).
 
 ![](https://i.imgur.com/wPIZ3Fd.png)
 
-## Ancientscales
-Can be found in the Lukewarm Ocean biomes or the Ocean Ruins.
+### Ancientscales
 
-* Almond: _Always_
-* Sapphire: _Always_
-* Smoke: _Always_
-* Bone: _10% chance & Inside Mineshaft and Stronghold if flooded_
-* Starshine: _Night Time & See Sky & Moon Phase third quarter to first quarter_
+It can be found mostly in the Lukewarm Ocean biomes or inside the structures.
+
+* Almond: _Common_
+* Sapphire: _Common_
+* Smoke: _Common_
+* Bone: _Inside the Mineshaft or Stronghold if flooded with water with 10% chance_
+* Starshine: _During nighttime and must see the sky with Moon Phase third quarter to first quarter_
 
 ![](https://i.imgur.com/0FjICMu.png)
 
-## Plentifins
-Can be found in the Warm/Lukewarm Ocean biomes. Bonedust often found in Mineshaft/Stronghold if flooded.
+### Plentifins
 
-* Olive: _Always_
-* Amber: _Dawn or Dusk & Not Raining & See Sky_
-* Cloudy: _Raining & See Sky_
-* Bonedust: _10% chance or Inside Mineshaft and Stronghold if flooded_
-* Watery: _Night Time & See Sky_
+It can be found mostly in the Warm or Lukewarm Ocean biomes or inside the structures.
+
+* Olive: _Common_
+* Amber: _During dawn or dusk with no rain and must see the sky_
+* Cloudy: _During raining and must see the sky_
+* Bonedust: _Inside the Mineshaft or Stronghold if flooded with water with 10% chance_
+* Watery: _During nighttime and must see the sky_
 
 ![](https://i.imgur.com/n5TwClQ.png)
 
-## Wildsplash
-Can be found in the Warm Ocean and Lush Caves biomes. Some are in specific biomes or around the blocks.
+### Wildsplash
 
-* Russet: _Always_
+It can be found mostly in the Warm Ocean and Lush Caves biome, or in specific biomes or around the blocks.
+
+* Russet: _Common_
 * Sandy: _Beach Coast_
 * Ocean: _Ocean Biomes_
-* Muddy: _10% chance & In Swamp Biomes_
-* Coral: _Night Time & See Sky & In Warm Ocean & Around Coral Reef minimum 24 blocks_
+* Muddy: _In the Swamp Biomes with 10% chance_
+* Coral: _In the Warm Ocean around Coral Reef within 24 blocks and during nighttime and must see the sky_
 
 ![](https://i.imgur.com/QnaVdjV.png)
 
-## Devilfish
-Can be found in the deep caves.
+### Devilfish
 
-* Ashen: _Always_
-* Seashell: _Always_
-* Lava: _Around Lava within 4 blocks_
+It can be found in the deep caves.
+
+* Ashen: _Common_
+* Seashell: _Common_
+* Lava: _Around Lava within four blocks_
 * Forsaken: _10% chance_
-* Firelight: _Night Time & Around Lava/Magma Block within 4 blocks_
+* Firelight: _During nighttime and around Lava or Magma Block within four blocks_
 
 #### Behaviors
-* Attack undead mobs
+
+* Attack undead mobs (Can be configured).
 
 ![](https://i.imgur.com/Vnbyuae.png)
 
-## Battlegills
-Can be found in the Pillager Outpost/Ocean Monument and during raids
+### Battlegills
 
-* Jade: _Always_
-* Sky: _See Sky_
-* Rum: _Always_
-* Sand: _10% chance & In Warm/Lukewarm Ocean biomes_
-* Bittersweet: _Night Time & See Sky_
+It can be found in the Pillager Outpost or Ocean Monument or during raids.
+
+* Jade: _Common_
+* Sky: _Must see the sky_
+* Rum: _Common_
+* Sand: _In the Warm or Lukewarm Ocean biomes with 10% chance_
+* Bittersweet: _During nighttime and must see the sky_
 
 #### Behaviors
-* Attack undead mobs/Ocean hostile mobs
+
+* Attack undead mobs or ocean hostile mobs (Can be configured).
 
 ![](https://i.imgur.com/AsSluAi.png)
 
-## Wreckers
-Can be found only in the Ocean Shipwrecks and Ocean Ruined Portal.
+### Wreckers
 
-* Rose: _Always_
-* Sun: _Day Time & See Sky_
-* Blackcloud: _Thundering & See Sky_
-* Snow: _10% chance & In Frozen Ocean biomes_
-* Moon: _Night Time & See Sky & Not New Moon_
+It can be found only in the Ocean Shipwrecks and Ocean Ruined Portal.
+
+* Rose: _Common_
+* Sun: _During daytime and must see the sky_
+* Blackcloud: _During thunderstorm and must see the sky_
+* Snow: _In the Frozen Ocean biomes with 10% chance_
+* Moon: _During nighttime and must see the sky with visible moon_
 
 #### Behaviors
-* Attack mobs/players
-* Swim around a nearby Shipwreck or Ruined Portal
+
+* Attack mobs/players (Can be configured).
+* Swim around a nearby Shipwreck or Ruined Portal.
 
 ![](https://i.imgur.com/z7AG6hd.png)
 
-## Stormfish
-Can be found in the Ocean biomes and during thunderstorm.
+### Stormfish
 
-* Ancient: _Always_
+It can be found in the Ocean biomes and during thunderstorm.
+
+* Ancient: _Common_
 * Shores: _Coast_
 * Wild: _Sparse Jungle_
-* Shadow: _10% chance & Skylight lower than or equals to 4_
-* Twilight: _Night Time_
+* Shadow: _Skylight lower than or equals to 4 with a 10 % chance_
+* Twilight: _During nighttime_
 
 #### Behaviors
-* Chance to get lightning strikes if swimming nearby the ocean surface
-* Immune to Lightning Bolt
+
+* Chance to get lightning strikes if it is swimming nearby the ocean surface
+* Immune to the Lightning Bolt
 
 ![](https://i.imgur.com/2JFzeNH.png)
 

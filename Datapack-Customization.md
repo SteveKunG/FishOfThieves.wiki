@@ -1,4 +1,6 @@
-# (WIP)
+## Datapack Customizations
+
+WIP More to come.
 
 You can add custom biomes for FOT fish to spawn in.
 

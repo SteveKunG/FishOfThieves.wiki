@@ -2,7 +2,8 @@
 
 ## Welcome to the Fish of Thieves wiki!
 
-This mod exclusively adds all fish from Sea of Thieves, adapted for Minecraft gameplay with unique behaviors and features.
+This mod exclusively adds all fish from the Sea of Thieves game,
+adapted for Minecraft gameplay with unique behaviors and features.
 
 Here you can find the information what fish can do, spawning locations, advancements, etc.
 
@@ -40,7 +41,7 @@ Here you can find the information what fish can do, spawning locations, advancem
 ### General
 - Trophy Max Health
 - Simple Spawning Condition
-  - Allows for easy spawning of all fish variants, regardless of their special conditions. If enabled, spawning will always occur, including for rare and night variants. Note: night time and rare variant probability settings still apply.
+  - Allows for easy spawning of all fish variants, regardless of their special conditions. If enabled, spawning will always occur, including for rare and night variants. Note: Nighttime and rare variant probability settings still apply.
 
 ### Spawn Rate
 - Trophy Probability
@@ -53,6 +54,6 @@ Here you can find the information what fish can do, spawning locations, advancem
 ---
 
 ## Advancements
-There are 7 challenging advancements to obtain, plus 2 hidden ones that you may discover. Have fun and good luck!
+There are seven challenging advancements to obtain, plus two hidden ones that you may discover. Have fun and good luck!
 
 ![](https://i.imgur.com/QGeyqu5.png)
