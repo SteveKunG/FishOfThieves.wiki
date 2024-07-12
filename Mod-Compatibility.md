@@ -10,7 +10,11 @@ FoT's Fish can be used in the mod recipes.
 
 ### [Immersive Weathering](https://www.curseforge.com/minecraft/mc-mods/immersive-weathering-fabric)
 
-Adds all FoT's Fish to the `freeze_immune_entity_types` tag.
+Adds all FoT's Fish to the `light_freeze_immune` tag.
+
+### [Continuity](https://www.curseforge.com/minecraft/mc-mods/continuity)
+
+Adds Emissive layer for FoT's Fish items
 
 ### [Canvas Renderer](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer)
 
@@ -22,6 +26,6 @@ Spawns a live fish instead of an item.
 
 ### [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
 
-FoT's Fish can be crafted to the fish fillet and can be put FoT's Fish inside the fish mount.
+FoT's Fish can be crafted to the Fish Fillet and can be put in the Fish Mount.
 
 ![](https://i.imgur.com/S0gN3Xt.png)
