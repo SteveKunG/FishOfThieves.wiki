@@ -2,7 +2,7 @@
 
 All fish spawning conditions are based on biomes, day-night cycles, surrounding blocks, terrain conditions, etc.
 
-With a 15% chance to spawn with [trophy size](https://seaofthieves.fandom.com/wiki/Fish#Trophy_Fish) (configurable).
+With a 15% chance to spawn with [trophy size](https://seaofthieves.wiki.gg/wiki/Fish#Trophy_Fish) (configurable).
 
 To simplify spawning, like in the Sea of Thieves. Enable the `Simple Spawning Condition` in the config.
 
