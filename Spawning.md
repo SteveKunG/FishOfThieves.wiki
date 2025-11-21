@@ -1,6 +1,6 @@
 ## Spawning Mechanics
 
-All fish spawning conditions are based on biomes, day-night cycles, surrounding blocks, terrain conditions, etc.
+All fish entity spawning conditions are based on biomes, day-night cycles, surrounding blocks, terrain conditions, etc. This apply when fishing at the current spot as well.
 
 With a 15% chance to spawn with [trophy size](https://seaofthieves.wiki.gg/wiki/Fish#Trophy_Fish) (configurable).
 
