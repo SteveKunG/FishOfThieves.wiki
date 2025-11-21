@@ -102,7 +102,7 @@ It can be found only in the deep caves.
 
 ### Battlegills
 
-It can be found in the Pillager Outpost or Ocean Monument or during raids.
+It can be found in the Pillager Outpost, Ocean Monument, Trial Chamber or during raids.
 
 * Jade: _Common_
 * Sky: _Must see the sky_
