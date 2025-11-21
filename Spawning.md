@@ -38,7 +38,7 @@ It can be found at around the island coast with specific biomes or required spec
 * Stone: _Beach Coast_
 * Moss: _Jungles, Swamp, Mangrove Swamp, Lush Caves biomes_
 * Honey: _Requires Bee Nest or Beehive with honey filled within twelve blocks_
-* Raven: _In the deep cave (below Y less than zero) with 10% chance_
+* Raven: _In the deep cave below Y zero (underneath the cave at the coast region) with 10% chance or the player has blindness effect with 1/3 random chance (player doesn't need to be in the deep cave)_
 * Amethyst: _Requires Amethyst Blocks in 2 blocks range with total 12 or more blocks. (You must fill water inside amethyst geode)_
 
 #### Behaviors
