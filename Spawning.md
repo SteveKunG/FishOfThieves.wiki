@@ -107,7 +107,7 @@ It can be found in the Pillager Outpost, Ocean Monument, Trial Chamber or during
 * Jade: _Common_
 * Sky: _Must see the sky_
 * Rum: _Common_
-* Sand: _In the Warm or Lukewarm Ocean biomes with 10% chance_
+* Sand: _In the Desert, Warm or Lukewarm Ocean biomes with 10% chance_
 * Bittersweet: _During nighttime and must see the sky_
 
 #### Behaviors
